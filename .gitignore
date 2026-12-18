@@ -1,0 +1,9 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[oc]
+.venv/
+venv/
+.DS_Store
